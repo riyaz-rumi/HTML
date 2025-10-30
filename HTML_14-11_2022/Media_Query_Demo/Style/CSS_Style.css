@@ -1,0 +1,38 @@
+body{
+	
+	background-color:red;
+}
+h1{
+	color:yellow;
+	text-align:center;
+}
+p{
+	text-align:left;
+	font-size:1.5em;
+}
+
+@media screen and (max-width: 720px) {
+body{
+	
+	background-color: Navy;
+	
+}
+}
+
+@media screen and (max-width: 480px) {
+body{
+	
+	background-color:Yellow;
+	
+}
+
+}
+
+
+
+
+
+
+
+
+

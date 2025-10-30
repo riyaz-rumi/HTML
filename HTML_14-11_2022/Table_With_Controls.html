@@ -1,0 +1,60 @@
+<!DOCTYPE HTML>
+<HTML>
+<HEAD>
+	<TITLE>Controls_Demo</TITLE>
+</HEAD>
+<BODY>
+<center>
+	<h1>Controls Demo</h1>
+	<table cellspacing="0" cellpadding="6"
+		bgcolor="lightyellow" border="1" width="95%">
+		<caption>
+			<font face="Verdana" size="4">Student Information</font>
+		</caption>
+		<tr bgcolor="pink">
+			<th width="10%">Roll.No.</th>
+			<th width="25%">Name</th>
+			<th width="25%">Gender</th>
+			<th width="20%">City</th>
+			<th width="20%">Pincode</th>
+		</tr>
+		<tr>
+			<td align="center" valign="Top">1</td>
+			<td align="left" valign="Top">
+			<input type="text" value="ABC" style="width:90%; padding:5px;"/>
+			<br /><br />
+			<input type="email" Placeholder="emailName@domain.com" style="width:90%;padding:5px;"/>
+			</td>
+			<td align="center" valign="Top">
+			<input type="radio" id="rdbMale" name="Gender" />Male
+			&nbsp;
+			<input type="radio" id="rdbFemale" name="Gender" />Female
+			<br />
+			<input type="radio" id="rdbTrans" name="Gender" />TransGender
+			</td>
+			<td align="center" valign="Top">
+				<select name="ddlCity" style="width:80%;">
+					<option value="0">Rajkot</option>
+					<option value="1">Jamnagar</option>
+					<option value="2">Baroda</option>
+				</select>
+			</td>
+			<td align="center" valign="Top">
+			<select name="lstCity" size="5" style="width:80%;">
+					<option value="0">360 001</option>
+					<option value="1">360 002</option>
+					<option value="2">360 003</option>
+				</select>
+			</td>
+		</tr>		
+	</table>
+<br><br>
+<input type="submit" value="Add Data" />
+<br><br>
+<input type="reset" value="Reset Data" />
+</center>
+</BODY>
+</HTML>
+
+
+

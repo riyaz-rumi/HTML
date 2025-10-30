@@ -1,0 +1,29 @@
+<HTML>
+<HEAD>
+	<TITLE>JavaScript_Demo</TITLE>
+    <link href="Style/CSS_Style.css" rel="stylesheet" />
+	<script>
+	    function PrintData() {
+	        document.getElementById("lblMsg").innerHTML = "Hello, "+ document.getElementById("txtName").value;
+	        document.getElementById("txtName").value = "";
+	    }
+	</script>
+</HEAD>
+<body>
+    <center>
+<h1>First JavaScript Demo</h1>
+    
+        Enter Name : 
+        <input type="text" id="txtName" class="txtInput" />
+        <br />
+        <input type="submit" id="btnSubmit" value="Submit" class="btnSubmit"  onclick="PrintData()"/>
+            <br />    
+        <p id="lblMsg" class="lbl"></p>
+        <script>
+
+        </script>
+
+
+    </center>
+</body>
+</HTML>

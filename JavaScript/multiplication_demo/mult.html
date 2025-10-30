@@ -1,0 +1,42 @@
+<html>
+
+<head>
+	<title>Multiplication</title>
+</head>
+
+<body>
+	<br><br>
+	<input type="text" id="SN" placeholder="Input start Number"></input>
+	<br><br>
+	<input type="text" id="EN" placeholder="Input end Number"></input>
+	<br><br>
+	<input type="text" id="CN" placeholder="Input Number"></input>
+	<br><br>
+	<input type="submit" value="   Multiplication   " onclick="myMult()"></input>
+	<br><br>
+	<p id="print"></p>
+
+	<script>
+		function myMult() {
+			SN = Number(document.getElementById('SN').value);
+			EN = Number(document.getElementById('EN').value);
+			CN = Number(document.getElementById('CN').value);
+
+			if (SN < EN) {
+				for (i = SN; i <= EN; i++) {
+					document.getElementById('print').innerHTML += CN + '   x   ' + i + '   =   ' + (CN * i) + '<br>';
+				}
+			}
+			else if (EN < SN) {
+				for (i = SN; i >= EN; i--) {
+					document.getElementById('print').innerHTML += CN + '   x   ' + i + '   =   ' + (CN * i) + '<br>';
+				}
+			}
+			else {
+				document.getElementById('print').innerHTML = 'Start = End';
+			}
+		}
+	</script>
+</body>
+
+</html>

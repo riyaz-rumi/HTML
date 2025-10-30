@@ -1,0 +1,40 @@
+body{
+	margin:0px;
+	padding:0px;
+	background-color:bisque;
+	color:brown;
+    font-family:Verdana;
+}
+.txt {
+    background-color:burlywood;
+    padding:5px;
+    color:black;
+    font-size:1.2em;    
+    width :55%;
+    border:2px solid brown;
+    margin-top:10px;
+}
+.btn {    
+    background-color:brown;
+    margin-top:15px;
+    color:white;
+    font-size:1.2em;
+    height:45px;
+    width :25%;
+}
+.lbl {
+    font-family:'Comic Sans MS';
+    font-size:2.0em;
+    color:black;
+    width:95%;
+    margin-top:20px;
+}
+.divOpr {
+    margin:0px;
+    padding:0px;
+    margin-top:20px;
+    margin-bottom:10px;
+    width:95%;
+    text-align:center;
+    font-size:1.2em;
+}

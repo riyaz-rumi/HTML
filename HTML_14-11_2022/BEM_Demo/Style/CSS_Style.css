@@ -1,0 +1,23 @@
+body{
+	font-family:'Comic Sans Ms';
+	background-color:orangered;
+	color:white;
+	text-align:center;
+}
+.divMain {    
+    padding:10px;
+    border:3px solid white;
+    width:75%;
+    font-size:3.0em;    
+}
+.divYellow {    
+    font-family:'Times New Roman';
+    background-color:yellow;
+    border:3px solid White;
+    color:navy;
+}
+.divNavy {    
+    padding:10px;    
+    background-color:Navy;   
+    color:yellow;
+}

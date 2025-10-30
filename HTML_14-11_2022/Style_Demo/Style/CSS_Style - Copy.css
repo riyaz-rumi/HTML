@@ -1,0 +1,31 @@
+body{
+	font-family:'Comic Sans Ms';
+	background-color:orangered;
+	color:white;
+}
+p{
+	font-size:3.0em;
+}
+.h1Css{
+		font-family:verdana; 
+		color:Navy; 
+		border:1px solid Red; 
+		padding:5px;
+		text-align:center;
+		}
+.h1CssColor{
+		font-family:verdana; 
+		color:Navy; 
+		border:1px solid Red; 
+		padding:5px;
+		text-align:center;
+		background-color:Yellow;
+		margin-top:0px;
+	}
+
+.h1CssColor:hover{
+		color:Red; 
+		background-color:White;
+		border-radius:90px;
+		margin-top:25%;
+	}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<title>JavaScript</title>
+	<style>
+		input {
+			border: none;
+			border-bottom: 1px solid black;
+			width: 3rem;
+			height: 1.5rem;
+			margin: 1rem 0.5rem;
+			font-size: 1.2rem;
+		}
+
+		button {
+			border: none;
+			border-radius: 5rem;
+			width: 8.5rem;
+			height: 2rem;
+			margin: 0.7rem;
+			font-size: 1.2rem;
+			font-family: 'Times New Roman', Times, serif;
+		}
+		span {
+			width: 5rem;
+			font-size: 1.2rem;
+		}
+		</style>
+</head>
+
+<body>
+	<input type="date" id="date"></input>
+	<br><br>
+	<input type="submit" value="Print" onclick="dateFunction()"></input>
+	<br><br>
+	<script>
+		function dateFunction() {
+			document.getElementById('date').innerHTML
+		}
+	</script>
+</body>
+
+</html>

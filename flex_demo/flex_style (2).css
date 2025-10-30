@@ -1,0 +1,77 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+html {
+	font-size: 1.2rem;
+}
+#MainDiv {
+	background-color: wheat;
+	width: 100vw;
+	height: 100vh;
+	/* margin: 1rem 1rem; */
+	display: flex;
+}
+.c1 {
+	background-color: wheat;
+	width: 48em;
+	height: 30rem;
+	top: 2rem;
+	/* margin: 1rem 1rem; */
+	margin: auto;
+/* 	flex:auto; */
+/* 	float: right; */
+}
+input {
+	background-color: wheat;
+	width: 10rem;
+	border-top: none;
+	border-left: none;
+	border-right: none;
+	border-bottom-color: black;
+	font-family: 'Times New Roman';
+	font-size: 1rem;
+}
+
+/* .c2 {
+	background-color: red;
+	width: 48em;
+	height: 3rem;
+	margin: 1rem 1rem;
+/* 	flex: content; */
+/* 	float: right; */
+}
+.c3{
+	background-color: blue;
+	width: 48em;
+	height: 3rem;
+	margin: 1rem 1rem;
+/* 	flex: content; */
+/* 	float: right; */
+} */
+
+
+/* .c4 {
+	background-color: green;
+	width: 48em;
+	height: 3rem;
+	/* margin: 1rem 1rem; */
+/* 	flex:auto; */
+/* 	float: right; */
+}
+.c5 {
+	background-color: red;
+	width: 48em;
+	height: 3rem;
+	/* margin: 1rem 1rem; */
+/* 	flex: content; */
+/* 	float: right; */
+}
+.c6{
+	background-color: blue;
+	width: 48em;
+	height: 3rem;
+	/* margin: 1rem 1rem; */
+/* 	flex: content; */
+/* 	float: right; */
+} */

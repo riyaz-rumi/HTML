@@ -1,0 +1,14 @@
+div
+{
+	width: 25%;
+	height: 1%;	
+	border:4.0em  solid skyblue;
+	margin: -35px;
+	border-radius: 8.0em;
+	padding: 10px;
+}
+audio
+{
+	border-radius: 3.0em;
+	width: 100%;
+}

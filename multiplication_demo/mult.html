@@ -1,0 +1,33 @@
+<html>
+
+<head>
+	<title>Multiplication</title>
+	<link rel="stylesheet" href="mult_style.css" />
+	<script href="mult_logic.js">
+		var a = Number(document.getElementById('f1').value);
+		function myMult() {
+			// if (f1.value < lmt.value) {
+				for (a = f1.value; i <= lmt.value; i++) {
+					document.getElementById('print').innerHTML += a + 'x' + i + '=' + (a * i) + '<br>';
+				}
+			// }
+			// else if (f1.value > lmt.value) {
+				for (a = f1.value; i >= lmt.value; i--) {
+					document.getElementById('print').innerHTML += a + 'x' + i + '=' + (a * i) + '<br>';
+				}
+			// else {
+			// 	document.getElementById('print').innerHTML = 'First = Limit';
+			// }
+		}
+	</script>
+</head>
+
+<body>
+	<input type="text" id="f1" placeholder="Input first Number"></input>
+	<input type="text" id="lmt" placeholder="Input limit"></input>
+	<input type="submit" value="   Press   " onclick="myMult()"></input>
+	<br><br>
+	<p id="print"></p>
+</body>
+
+</html>

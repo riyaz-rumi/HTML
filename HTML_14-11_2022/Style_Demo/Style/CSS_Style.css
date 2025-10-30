@@ -1,0 +1,44 @@
+body{
+	font-family:'Comic Sans Ms';
+	background-color:orangered;
+	color:white;
+}
+#p_Title{
+	font-size:4.0em;
+	text-align:center;
+}
+#p_Content{
+	font-size:1.0em;
+	text-align:justify;
+}
+p{
+	font-size:2.0em;
+}
+.Color{
+	color:yellow;
+}
+.UnderLine{
+	text-decoration:underline;
+}
+.h1Css{
+		font-family:verdana; 
+		color:Navy; 
+		border:1px solid Red; 
+		padding:5px;
+		text-align:center;
+		}
+.h1CssColor{
+		font-family:verdana; 
+		border:1px solid Red; 
+		padding:5px;
+		text-align:center;
+		background-color:Orange;
+		margin-top:0px;
+	}
+
+.h1CssColor:hover{
+		color:Red; 
+		background-color:White;
+		border-radius:90px;
+		margin-top:25%;
+	}

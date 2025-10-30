@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<title>Loop</title>
+</head>
+
+<body>
+	<br><br>
+	<input type="text" id="f1" placeholder="Input first Number"></input>
+	<br><br>
+	<input type="text" id="f2" placeholder="Input Second Number"></input>
+	<br><br>
+	<input type="submit" value="   Press   " onclick="myWhileLoop()"></input>
+	<br><br>
+	<p id="print"></p>
+
+	<script>
+		function myWhileLoop() {
+			a = (Number(document.getElementById('f1').value));
+			b = (Number(document.getElementById('f2').value));
+			document.getElementById("print").innerHTML = ' ';
+			if (a < b) {
+				while (a <= b) {
+					document.getElementById("print").innerHTML += a + ' ';
+					a++;
+				}
+			}
+			else if (a > b) {
+				while (a >= b) {
+					document.getElementById('print').innerHTML += a + ' ';
+					a--;
+				}
+			}
+			else {
+				document.getElementById('print').innerHTML = 'First = Second';
+			}
+		}
+	</script>
+</body>
+
+</html>

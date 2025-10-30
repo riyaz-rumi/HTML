@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<title>Array</title>
+</head>
+
+<body onload="myArr()">
+	<h2>myArray</h2>
+	<p id="print"></p>
+	<hr>
+	<input type="submit" value=" myArr2 after push element - 4 " onclick="push()">
+	<p id="print2"></p>
+	<hr>
+	<input type="submit" value=" myArr3 after pop myArr " onclick="pop()">
+	<p id="print3"></p>
+	<hr>
+	<input type="submit" value=" myArr4 after slice(2, 5) the myArr3 " onclick="slice()">
+	<p id="print4"></p>
+	<hr>
+
+	<script type="text/javascript">
+		function myArr() {
+			myArr = [45, 54, 42, 55, 42, 24];
+			for (i = 0; i < myArr.length; i++) {
+				document.getElementById("print").innerHTML += 'myArr : [ ' + i + ' ] ' + ' = ' + myArr[i] + '<br>';
+			}
+		}
+
+		function push() {
+			myArr2 = [45, 54, 42, 55, 42, 24];
+			myArr2.push([4]);
+			for (i = 0; i < myArr2.length; i++) {
+				document.getElementById("print2").innerHTML += 'myArr2 : [ ' + i + ' ] ' + ' = ' + myArr2[i] + '<br>';
+			}
+		}
+
+		function pop() {
+			myArr3 = [45, 54, 42, 55, 42, 24, 4];
+			myArr3.pop();
+			for (i = 0; i < myArr3.length; i++) {
+				document.getElementById("print3").innerHTML += 'myArr3 : [ ' + i + ' ] ' + ' = ' + myArr3[i] + '<br>';
+			}
+		}
+
+		function slice() {
+			myArr4 = [45, 54, 42, 55, 42, 24, 4];
+			myArr4.slice(0, 3);
+							document.getElementById("print4").innerHTML += myArr4.slice(2, 5) + '<br>';
+		}
+	</script>
+</body>
+
+</html>

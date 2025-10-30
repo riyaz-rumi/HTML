@@ -1,0 +1,50 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+.c1 {
+	background-color: darkorange;
+	width: 76px;
+	height: 63px;
+	color: orange;
+	margin-top: 76px;
+	margin-left: 76px;
+}
+.c2 {
+	background-color: green;
+	width: 76px;
+	height: 63px;
+	color: green;
+	margin-top: -63px;
+	margin-left: 156px;
+
+}
+.c3 {
+	background-color: blue;
+	width: 76px;
+	height: 63px;
+	color: orange;
+	margin-left: 76px;
+	margin-top: 4px;
+}
+.c4 {
+	background-color: orange;
+	width: 76px;
+	height: 63px;
+	color: orange;
+	margin-left: 156px;
+	margin-top: -63px;
+}
+.c5 {
+	background-color: none;
+	width: 760px;
+	height: 129px;
+	color: grey;
+	margin-top: -140px;
+	margin-left: 240px;
+}
+header {
+	font-size: 10rem;
+	font-family: Arial;
+	
+}

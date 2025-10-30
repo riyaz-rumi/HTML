@@ -1,0 +1,55 @@
+body {
+	color: darkviolet;
+	background-color: wheat;	
+	text-align: center;
+}
+img.img_0 {
+	width: 10%;
+	box-shadow: 0px 0px 0px 0.5px white;
+	transition-duration: 1s;
+
+}
+:hover.img_0{
+	width: 15%;
+	box-shadow: 10px 10px 10px  black;
+	border-radius: 0.5em;
+}
+h1{
+	font-family: Century Gothic;
+	color: darkviolet;
+	transition-duration: 2s;
+}
+h1:hover { 
+	font-size: 3.0em;		
+}
+table{
+	border: 2px solid darkviolet;
+	color: black;
+	width: 40%;
+	color: black;
+	border-radius: 0.5em;
+	padding: 2px;
+	text-decoration: strong italic;
+}
+tr {
+
+	border:  2px solid skyblue;
+}
+a {
+	color: darkviolet;
+}
+th{
+	font-family: verdana;
+	font-size: 0.9em;
+	color: darkviolet;
+}
+.img3{
+	width: 90%;
+	
+}
+:hover.img3 {
+	width: 100%;
+	transition-duration: 1s;
+	border-radius: 1rem;
+	box-shadow: 0px 0px 0px 0.5px white;
+}

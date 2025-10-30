@@ -1,0 +1,60 @@
+<html>
+
+<head>
+	<title>Cal C</title>
+	<link rel="stylesheet" href="clac_style.css" />
+	<script href="calc_logic.js">
+		// var a = Number(document.getElementById('i1').value);
+		// var b = Number(document.getElementById('i2').value);
+		// var c = document.getElementById('Ans').innerHTML;
+		function myAddition() {
+			let a = Number(document.getElementById('i1').value);
+			let b = Number(document.getElementById('i2').value);
+			document.getElementById('Ans').innerHTML = a + b;
+			// document.getElementById('Ans').innerHTML
+			// 	= (Number(document.getElementById('i1').value) + Number(document.getElementById('i2').value));
+		}
+		function mySubtraction() {
+			// document.getElementById('Ans').innerHTML
+			// 	= (Number(document.getElementById('i1').value) - Number(document.getElementById('i2').value));
+			let a = Number(document.getElementById('i1').value);
+			let b = Number(document.getElementById('i2').value);
+			document.getElementById('Ans').innerHTML = a - b;
+
+		}
+		function myMultiplication() {
+			// document.getElementById('Ans').innerHTML
+			// 	= (Number(document.getElementById('i1').value) * Number(document.getElementById('i2').value));
+			let a = Number(document.getElementById('i1').value);
+			let b = Number(document.getElementById('i2').value);
+			document.getElementById('Ans').innerHTML = a * b;
+
+		}
+
+		function myDivision() {
+			// document.getElementById('Ans').innerHTML
+			// 	= (Number(document.getElementById('i1').value) / Number(document.getElementById('i2').value));
+			let a = Number(document.getElementById('i1').value);
+			let b = Number(document.getElementById('i2').value);
+			document.getElementById('Ans').innerHTML = a / b;
+
+		}
+
+	</script>
+</head>
+
+<body>
+	<input type="text" id="i1"></input>
+	<input type="text" id="i2"></input>
+	<br><br>
+	<input id="add" type="radio" name="operation" onclick="myAddition()">Addition</input>
+	<br><br>
+	<input id="sub" type="radio" name="operation" onclick="mySubtraction()">Subtraction</input>
+	<br><br>
+	<input id="mult" type="radio" name="operation" onclick="myMultiplication()">Multiplication</input>
+	<br><br>
+	<input id="divi" type="radio" name="operation" onclick="myDivision()">Division</input>
+	<p id="Ans"></p>
+</body>
+
+</html>

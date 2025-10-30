@@ -1,0 +1,16 @@
+body
+{
+	background-color: #E8E8E8;
+}
+table
+{
+	 border: 0px;
+	 padding: 7.0em solid silver;
+	 spacing: 2.0em;
+	 width: 99%;
+	border-redius: 5.0em;
+}
+tr
+{
+	border-redius: 5.0em;
+}
